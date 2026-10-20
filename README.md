@@ -59,7 +59,7 @@ OpenDrop, aynı yerel ağdaki (LAN/Wi-Fi) bilgisayarların birbirlerini otomatik
 Repoyu bilgisayarınıza indirin veya klonlayın:
 
 ```bash
-git clone https://github.com/your-username/OpenDrop.git
+git clone https://github.com/Nazmicanyrs/OpenDrop.git
 cd OpenDrop
 ```
 
